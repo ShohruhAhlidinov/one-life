@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #222;
+  line-height: 1.5;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.onelife__section {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr;
+  gap: 40px;
+  padding: 40px 20px;
+}
+
+.onelife__imglar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.product__gallery .t__shirt {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.onelife__images img {
+  width: 444px;
+  height: 530px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.onelife__title {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.one__rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.onelife__narx {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.onelife__preice {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.onelife__old-price {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.sale {
+  background: #ffe1e1;
+  color: red;
+  padding: 6px 12px;
+  border-radius: 10px;
+}
+
+.onelife__info {
+  color: #444;
+  line-height: 1.6;
+}
+
+.color-options {
+  display: flex;
+  gap: 12px;
+}
+
+.color-options span {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.onelife__chigar-rang {
+  background: #5d5d3b;
+
+}
+.onelife__toqyashil-rang {
+  background: #243035;
+}
+.onelife__toqkok {
+  background: #2f314d;
+}
+
+.active-color {
+  border-color: black ;
+}
+
+.onelife__razmer {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.onelife__razmer button {
+  padding: 8px 20px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+  cursor: pointer;
+}
+
+.btn__qora,
+.active-size {
+  background: black !important;
+  color: white !important;
+}
+
+.onelife__raqam-btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.count {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.count button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.onelife__cart-btn {
+  padding: 12px 40px;
+  background: black;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+}
